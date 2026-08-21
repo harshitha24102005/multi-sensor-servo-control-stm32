@@ -142,4 +142,5 @@ The push button is used to switch between AUTO and MANUAL modes.
 ## 👨‍💻 Author
 
 Harshitha S
-ECE Student
+Electronics & Communication Engineering
+
